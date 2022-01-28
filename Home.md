@@ -1,0 +1,32 @@
+**# Target: Registration page which uses DB for validation**
+
+Step: 1 Design the DB, table, columns
+Step: 2 Draw ER diagram 
+
+Implementation: 
+
+Step: 3  Create tables and columns 
+Step: 4 Create the Registration page 
+Step: 5 Establish the connection between DB and UI
+Step: 6 Technical Validation/ Testing
+Step: 7 Functional testing 
+Step: 8 Complete
+
+
+Step:1 
+Design the DB, table, columns  
+
+1. Unique ID will be email address (primary key) 
+2. First name (Not NULL)
+3. Last name (Not NULL)
+4. Phone 
+5. Address (Not NULL)
+6. DOB (Not NULL) 
+7. Date of registration (Not NULL)
+
+
+
+UI Design:
+Buttons:  Signup, Forgot password, Login  
+
+
