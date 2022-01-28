@@ -1,4 +1,4 @@
-**# Target: Registration page which uses DB for validation**
+**# Target: Registration page which uses DB for validation Jan 27th 2022**
 
 Step: 1 Design the DB, table, columns
 Step: 2 Draw ER diagram 
@@ -29,4 +29,7 @@ Design the DB, table, columns
 UI Design:
 Buttons:  Signup, Forgot password, Login  
 
-
+Tasks:
+Target date: 28th Jan 2022
+1. We need to draw ER diagram 
+2. Design table with data types 
