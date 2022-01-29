@@ -5,8 +5,8 @@ Step: 2 Draw ER diagram
 
 Implementation: 
 
-Step: 3  Create tables and columns 
-Step: 4 Create the Registration page 
+Step: 3 Create tables and columns 
+Step: 4 Create the Registration page (UI)
 Step: 5 Establish the connection between DB and UI
 Step: 6 Technical Validation/ Testing
 Step: 7 Functional testing 
@@ -33,3 +33,10 @@ Tasks:
 Target date: 28th Jan 2022
 1. We need to draw ER diagram 
 2. Design table with data types 
+
+
+**Meeting minutes for 28th Jan 2022: **
+Tasks:
+In Java we need to create registration page using jsp, servlets, HTML and CSS. 
+Target date: 30th Jan 2022. 
+Touch base call on 29th Jan 2022. 
